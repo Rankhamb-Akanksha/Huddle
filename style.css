@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  height: 150vh;
+  background: url("./images/bg-desktop.svg") no-repeat center center;
+  background-color: hsl(257, 40%, 49%);
+  background-size: cover;
+  position: relative;
+}
+.content {
+  display: flex;
+  align-items: center; /* vertically align image + text */
+  justify-content: space-between; /* push them apart */
+  padding: 100px; /* space inside */
+  color: white; /* since background is dark */
+}
+.content img {
+  max-width: 50%; /* keep image responsive */
+  height: auto;
+}
+
+.content-type {
+  max-width: 45%; /* limit text width */
+}
+.content-type h1 {
+  margin: 10px;
+}
+.content-type p {
+  margin: 15px;
+}
+.btn {
+    width: 150px;
+  padding: 15px;
+
+  border-radius: 25px;
+  color: black;
+}
+
